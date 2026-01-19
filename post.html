@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Future of AI in Everyday Life - BlogSphere</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-journal-richtext text-primary me-2"></i>BlogSphere
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Categories</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="category.html?cat=technology">Technology</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=lifestyle">Lifestyle</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=travel">Travel</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=food">Food & Recipes</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=business">Business</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <form class="d-flex search-form">
+                        <div class="input-group">
+                            <input class="form-control" type="search" placeholder="Search...">
+                            <button class="btn btn-outline-primary" type="submit">
+                                <i class="bi bi-search"></i>
+                            </button>
+                        </div>
+                    </form>
+                    <a href="profile.html" class="btn btn-primary rounded-pill px-3">
+                        <i class="bi bi-person-circle me-1"></i> Profile
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Reading Progress Bar -->
+    <div class="reading-progress-container">
+        <div class="reading-progress-bar" id="readingProgress"></div>
+    </div>
+
+    <!-- Post Header -->
+    <header class="post-header py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <nav aria-label="breadcrumb" class="mb-3">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                            <li class="breadcrumb-item"><a href="category.html?cat=technology">Technology</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">AI in Everyday Life</li>
+                        </ol>
+                    </nav>
+
+                    <div class="d-flex flex-wrap gap-2 mb-3">
+                        <a href="category.html?cat=technology" class="badge bg-primary text-decoration-none">Technology</a>
+                        <span class="badge bg-light text-dark">Artificial Intelligence</span>
+                        <span class="badge bg-light text-dark">Future Tech</span>
+                    </div>
+
+                    <h1 class="display-4 fw-bold mb-4">The Future of Artificial Intelligence in Everyday Life</h1>
+
+                    <p class="lead text-muted mb-4">Discover how AI is transforming the way we live, work, and interact with technology. From smart homes to personalized healthcare, artificial intelligence is reshaping every aspect of our daily routines.</p>
+
+                    <div class="d-flex flex-wrap align-items-center gap-4 mb-4">
+                        <div class="d-flex align-items-center">
+                            <a href="profile.html">
+                                <img src="https://picsum.photos/seed/author1/60/60" class="rounded-circle me-3" alt="Author">
+                            </a>
+                            <div>
+                                <a href="profile.html" class="text-decoration-none fw-semibold">John Anderson</a>
+                                <p class="text-muted small mb-0">Tech Writer & AI Researcher</p>
+                            </div>
+                        </div>
+                        <div class="vr d-none d-md-block"></div>
+                        <div class="d-flex flex-wrap gap-3 text-muted small">
+                            <span><i class="bi bi-calendar3 me-1"></i>January 15, 2024</span>
+                            <span><i class="bi bi-clock me-1"></i>8 min read</span>
+                            <span><i class="bi bi-eye me-1"></i>12,547 views</span>
+                        </div>
+                    </div>
+
+                    <!-- Post Stats Bar -->
+                    <div class="post-stats-bar d-flex flex-wrap justify-content-between align-items-center p-3 bg-light rounded-3">
+                        <div class="d-flex gap-4">
+                            <button class="btn btn-link text-decoration-none p-0 post-action-btn">
+                                <i class="bi bi-heart me-1"></i>
+                                <span class="fw-semibold">843</span>
+                                <span class="text-muted d-none d-sm-inline">Likes</span>
+                            </button>
+                            <button class="btn btn-link text-decoration-none p-0 post-action-btn">
+                                <i class="bi bi-chat me-1"></i>
+                                <span class="fw-semibold">156</span>
+                                <span class="text-muted d-none d-sm-inline">Comments</span>
+                            </button>
+                            <button class="btn btn-link text-decoration-none p-0 post-action-btn">
+                                <i class="bi bi-share me-1"></i>
+                                <span class="fw-semibold">89</span>
+                                <span class="text-muted d-none d-sm-inline">Shares</span>
+                            </button>
+                        </div>
+                        <div class="d-flex gap-2 mt-2 mt-sm-0">
+                            <button class="btn btn-sm btn-outline-primary rounded-pill">
+                                <i class="bi bi-bookmark me-1"></i>Save
+                            </button>
+                            <div class="dropdown">
+                                <button class="btn btn-sm btn-outline-secondary rounded-pill dropdown-toggle" data-bs-toggle="dropdown">
+                                    <i class="bi bi-share me-1"></i>Share
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="#"><i class="bi bi-twitter-x me-2"></i>Twitter</a></li>
+                                    <li><a class="dropdown-item" href="#"><i class="bi bi-facebook me-2"></i>Facebook</a></li>
+                                    <li><a class="dropdown-item" href="#"><i class="bi bi-linkedin me-2"></i>LinkedIn</a></li>
+                                    <li><a class="dropdown-item" href="#"><i class="bi bi-link-45deg me-2"></i>Copy Link</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Image -->
+    <section class="post-featured-image mb-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <figure class="figure w-100">
+                        <img src="https://picsum.photos/seed/postfeat/1200/600" class="figure-img img-fluid rounded-4 shadow" alt="AI Future">
+                        <figcaption class="figure-caption text-center mt-2">AI is revolutionizing how we interact with technology in our daily lives. Image credit: Unsplash</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Post Content -->
+    <article class="post-content">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <!-- Table of Contents -->
+                    <div class="toc-container bg-light rounded-3 p-4 mb-5">
+                        <h5 class="fw-semibold mb-3"><i class="bi bi-list-nested me-2"></i>Table of Contents</h5>
+                        <nav class="toc-nav">
+                            <ol class="toc-list">
+                                <li><a href="#introduction">Introduction to AI in Daily Life</a></li>
+                                <li><a href="#smart-homes">Smart Homes and IoT</a></li>
+                                <li><a href="#healthcare">AI in Healthcare</a></li>
+                                <li><a href="#transportation">Autonomous Transportation</a></li>
+                                <li><a href="#work">AI in the Workplace</a></li>
+                                <li><a href="#challenges">Challenges and Considerations</a></li>
+                                <li><a href="#conclusion">Conclusion</a></li>
+                            </ol>
+                        </nav>
+                    </div>
+
+                    <!-- Article Body -->
+                    <div class="article-body">
+                        <h2 id="introduction">Introduction to AI in Daily Life</h2>
+                        <p class="lead">Artificial Intelligence has transitioned from science fiction to an integral part of our everyday existence. What once seemed like distant future technology now powers everything from our smartphones to our refrigerators.</p>
+
+                        <p>The rapid advancement of machine learning algorithms, coupled with the exponential growth in computational power and data availability, has accelerated AI adoption across virtually every sector. According to recent studies, over 77% of devices we use today feature some form of AI technology, whether we're aware of it or not.</p>
+
+                        <blockquote class="blockquote-custom">
+                            <p>"The question is not whether AI will transform our lives, but how we will adapt to and shape this transformation."</p>
+                            <footer>— Dr. Fei-Fei Li, Stanford AI Lab</footer>
+                        </blockquote>
+
+                        <h2 id="smart-homes">Smart Homes and IoT</h2>
+                        <p>The concept of a "smart home" has evolved dramatically over the past decade. Today's AI-powered home systems can learn your preferences, anticipate your needs, and create personalized environments that adapt in real-time.</p>
+
+                        <figure class="figure my-4">
+                            <img src="https://picsum.photos/seed/smarthome/800/450" class="figure-img img-fluid rounded-3" alt="Smart Home">
+                            <figcaption class="figure-caption">Modern smart homes integrate AI across multiple systems for seamless automation.</figcaption>
+                        </figure>
+
+                        <h3>Key Features of AI-Powered Homes</h3>
+                        <ul>
+                            <li><strong>Climate Control:</strong> AI systems learn your temperature preferences and optimize energy usage based on occupancy patterns and weather forecasts.</li>
+                            <li><strong>Security:</strong> Facial recognition, anomaly detection, and predictive threat assessment keep homes safer than ever.</li>
+                            <li><strong>Energy Management:</strong> Smart grids and AI algorithms can reduce household energy consumption by up to 30%.</li>
+                            <li><strong>Voice Assistants:</strong> Natural language processing enables seamless interaction with home systems.</li>
+                        </ul>
+
+                        <div class="info-box info-box-primary my-4">
+                            <h5><i class="bi bi-lightbulb me-2"></i>Did You Know?</h5>
+                            <p class="mb-0">The global smart home market is projected to reach $313.95 billion by 2027, with AI being the primary driver of this growth.</p>
+                        </div>
+
+                        <h2 id="healthcare">AI in Healthcare</h2>
+                        <p>Perhaps nowhere is AI's potential more significant than in healthcare. From early disease detection to personalized treatment plans, artificial intelligence is revolutionizing how we approach medicine.</p>
+
+                        <h3>Diagnostic Applications</h3>
+                        <p>AI systems can now analyze medical images with accuracy that matches or exceeds human radiologists. Deep learning algorithms have shown remarkable success in detecting:</p>
+
+                        <div class="row g-3 my-4">
+                            <div class="col-md-4">
+                                <div class="stat-card text-center p-4 bg-primary text-white rounded-3">
+                                    <h2 class="display-4 fw-bold">94%</h2>
+                                    <p class="mb-0">Accuracy in detecting skin cancer</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="stat-card text-center p-4 bg-success text-white rounded-3">
+                                    <h2 class="display-4 fw-bold">89%</h2>
+                                    <p class="mb-0">Early detection of diabetic retinopathy</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="stat-card text-center p-4 bg-info text-white rounded-3">
+                                    <h2 class="display-4 fw-bold">97%</h2>
+                                    <p class="mb-0">Breast cancer identification rate</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h2 id="transportation">Autonomous Transportation</h2>
+                        <p>Self-driving vehicles represent one of the most visible applications of AI in everyday life. Companies like Tesla, Waymo, and numerous traditional automakers are racing to perfect autonomous driving technology.</p>
+
+                        <figure class="figure my-4">
+                            <img src="https://picsum.photos/seed/autocar/800/450" class="figure-img img-fluid rounded-3" alt="Autonomous Vehicle">
+                            <figcaption class="figure-caption">Autonomous vehicles use a combination of cameras, radar, and AI to navigate safely.</figcaption>
+                        </figure>
+
+                        <p>The implications of widespread autonomous transportation extend far beyond convenience:</p>
+
+                        <div class="accordion my-4" id="transportAccordion">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#safety">
+                                        <i class="bi bi-shield-check me-2"></i>Safety Improvements
+                                    </button>
+                                </h2>
+                                <div id="safety" class="accordion-collapse collapse show" data-bs-parent="#transportAccordion">
+                                    <div class="accordion-body">
+                                        Over 90% of traffic accidents are caused by human error. Autonomous vehicles could potentially eliminate these accidents, saving millions of lives globally each year.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#environment">
+                                        <i class="bi bi-globe me-2"></i>Environmental Impact
+                                    </button>
+                                </h2>
+                                <div id="environment" class="accordion-collapse collapse" data-bs-parent="#transportAccordion">
+                                    <div class="accordion-body">
+                                        AI-optimized routes and driving patterns can reduce fuel consumption by up to 20%, significantly lowering carbon emissions from transportation.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#urban">
+                                        <i class="bi bi-buildings me-2"></i>Urban Planning
+                                    </button>
+                                </h2>
+                                <div id="urban" class="accordion-collapse collapse" data-bs-parent="#transportAccordion">
+                                    <div class="accordion-body">
+                                        Autonomous vehicles could reduce the need for parking spaces by up to 90%, freeing urban land for parks, housing, and community spaces.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h2 id="work">AI in the Workplace</h2>
+                        <p>The integration of AI into work environments is perhaps the most debated aspect of this technological revolution. While concerns about job displacement are valid, AI is also creating new opportunities and enhancing human capabilities.</p>
+
+                        <h3>Collaborative Intelligence</h3>
+                        <p>Rather than replacing humans entirely, the most successful AI implementations augment human decision-making. This "collaborative intelligence" model leverages the strengths of both humans and machines:</p>
+
+                        <div class="comparison-table table-responsive my-4">
+                            <table class="table table-bordered">
+                                <thead class="table-dark">
+                                    <tr>
+                                        <th>Capability</th>
+                                        <th>Humans Excel</th>
+                                        <th>AI Excels</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Pattern Recognition</td>
+                                        <td>Context and nuance</td>
+                                        <td>Speed and scale</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Decision Making</td>
+                                        <td>Ethics and judgment</td>
+                                        <td>Data analysis</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Creativity</td>
+                                        <td>Novel ideas</td>
+                                        <td>Iteration and variation</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Communication</td>
+                                        <td>Emotional intelligence</td>
+                                        <td>24/7 availability</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h2 id="challenges">Challenges and Considerations</h2>
+                        <p>Despite the tremendous potential of AI, its widespread adoption comes with significant challenges that society must address:</p>
+
+                        <div class="info-box info-box-warning my-4">
+                            <h5><i class="bi bi-exclamation-triangle me-2"></i>Key Challenges</h5>
+                            <ul class="mb-0">
+                                <li><strong>Privacy Concerns:</strong> AI systems often require vast amounts of personal data</li>
+                                <li><strong>Algorithmic Bias:</strong> AI can perpetuate and amplify existing societal biases</li>
+                                <li><strong>Job Displacement:</strong> Automation may eliminate certain job categories</li>
+                                <li><strong>Security Risks:</strong> AI systems can be vulnerable to adversarial attacks</li>
+                            </ul>
+                        </div>
+
+                        <h2 id="conclusion">Conclusion</h2>
+                        <p>The integration of AI into everyday life is not a question of if, but how and when. As we stand at this technological crossroads, the decisions we make today will shape the AI-powered world of tomorrow.</p>
+
+                        <p>By approaching AI development with thoughtfulness, inclusivity, and a commitment to human values, we can harness this transformative technology to create a future that benefits everyone. The journey is just beginning, and the possibilities are limitless.</p>
+
+                        <div class="cta-box bg-primary text-white rounded-4 p-4 my-5">
+                            <div class="row align-items-center">
+                                <div class="col-md-8">
+                                    <h4 class="mb-2">Want to learn more about AI?</h4>
+                                    <p class="mb-0 opacity-75">Subscribe to our newsletter for weekly insights on emerging technologies.</p>
+                                </div>
+                                <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                                    <button class="btn btn-light btn-lg">Subscribe Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tags -->
+                    <div class="post-tags my-5">
+                        <h6 class="fw-semibold mb-3"><i class="bi bi-tags me-2"></i>Tags</h6>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="#" class="badge bg-light text-dark text-decoration-none">Artificial Intelligence</a>
+                            <a href="#" class="badge bg-light text-dark text-decoration-none">Machine Learning</a>
+                            <a href="#" class="badge bg-light text-dark text-decoration-none">Future Technology</a>
+                            <a href="#" class="badge bg-light text-dark text-decoration-none">Smart Home</a>
+                            <a href="#" class="badge bg-light text-dark text-decoration-none">Healthcare Tech</a>
+                            <a href="#" class="badge bg-light text-dark text-decoration-none">Autonomous Vehicles</a>
+                            <a href="#" class="badge bg-light text-dark text-decoration-none">Digital Transformation</a>
+                        </div>
+                    </div>
+
+                    <!-- Author Box -->
+                    <div class="author-box bg-light rounded-4 p-4 my-5">
+                        <div class="row align-items-center">
+                            <div class="col-auto">
+                                <a href="profile.html">
+                                    <img src="https://picsum.photos/seed/author1/100/100" class="rounded-circle" alt="John Anderson">
+                                </a>
+                            </div>
+                            <div class="col">
+                                <h5 class="mb-1">
+                                    <a href="profile.html" class="text-decoration-none">John Anderson</a>
+                                </h5>
+                                <p class="text-muted small mb-2">Tech Writer & AI Researcher</p>
+                                <p class="mb-3">John has been covering technology and artificial intelligence for over a decade. He holds a PhD in Computer Science from MIT and is passionate about making complex tech topics accessible to everyone.</p>
+                                <div class="d-flex gap-2">
+                                    <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-twitter-x"></i></a>
+                                    <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-linkedin"></i></a>
+                                    <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-globe"></i></a>
+                                    <a href="profile.html" class="btn btn-sm btn-primary ms-2">View Profile</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Post Actions -->
+                    <div class="post-actions d-flex flex-wrap justify-content-between align-items-center py-4 border-top border-bottom my-5">
+                        <div class="d-flex gap-3">
+                            <button class="btn btn-outline-danger rounded-pill like-btn">
+                                <i class="bi bi-heart me-1"></i>Like <span class="badge bg-danger ms-1">843</span>
+                            </button>
+                            <button class="btn btn-outline-primary rounded-pill">
+                                <i class="bi bi-bookmark me-1"></i>Save
+                            </button>
+                        </div>
+                        <div class="d-flex gap-2 mt-3 mt-sm-0">
+                            <span class="text-muted me-2">Share:</span>
+                            <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-whatsapp"></i></a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-link-45deg"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Comments Section -->
+                    <section class="comments-section my-5">
+                        <h4 class="fw-bold mb-4">
+                            <i class="bi bi-chat-dots me-2"></i>Comments (156)
+                        </h4>
+
+                        <!-- Comment Form -->
+                        <div class="comment-form bg-light rounded-4 p-4 mb-5">
+                            <div class="d-flex gap-3">
+                                <img src="https://picsum.photos/seed/user/50/50" class="rounded-circle flex-shrink-0" width="50" height="50" alt="User">
+                                <div class="flex-grow-1">
+                                    <textarea class="form-control mb-3" rows="3" placeholder="Write a comment..."></textarea>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="d-flex gap-2">
+                                            <button class="btn btn-sm btn-outline-secondary"><i class="bi bi-emoji-smile"></i></button>
+                                            <button class="btn btn-sm btn-outline-secondary"><i class="bi bi-image"></i></button>
+                                            <button class="btn btn-sm btn-outline-secondary"><i class="bi bi-code-slash"></i></button>
+                                        </div>
+                                        <button class="btn btn-primary rounded-pill px-4">Post Comment</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Comments List -->
+                        <div class="comments-list">
+                            <!-- Comment 1 -->
+                            <div class="comment-item mb-4">
+                                <div class="d-flex gap-3">
+                                    <a href="profile.html">
+                                        <img src="https://picsum.photos/seed/comm1/50/50" class="rounded-circle flex-shrink-0" width="50" height="50" alt="Commenter">
+                                    </a>
+                                    <div class="flex-grow-1">
+                                        <div class="comment-content bg-light rounded-3 p-3">
+                                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                                <div>
+                                                    <a href="profile.html" class="fw-semibold text-decoration-none">Sarah Mitchell</a>
+                                                    <span class="badge bg-primary ms-2">Top Contributor</span>
+                                                    <p class="text-muted small mb-0">2 hours ago</p>
+                                                </div>
+                                                <div class="dropdown">
+                                                    <button class="btn btn-sm btn-link text-muted" data-bs-toggle="dropdown">
+                                                        <i class="bi bi-three-dots"></i>
+                                                    </button>
+                                                    <ul class="dropdown-menu dropdown-menu-end">
+                                                        <li><a class="dropdown-item" href="#">Report</a></li>
+                                                        <li><a class="dropdown-item" href="#">Copy Link</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <p class="mb-0">This is an excellent overview of AI's impact on our daily lives! I especially appreciated the section on healthcare applications. As someone working in the medical field, I've seen firsthand how AI is transforming diagnostics.</p>
+                                        </div>
+                                        <div class="comment-actions d-flex gap-3 mt-2 ps-3">
+                                            <button class="btn btn-sm btn-link text-decoration-none p-0">
+                                                <i class="bi bi-heart me-1"></i>24
+                                            </button>
+                                            <button class="btn btn-sm btn-link text-decoration-none p-0">
+                                                <i class="bi bi-reply me-1"></i>Reply
+                                            </button>
+                                        </div>
+
+                                        <!-- Reply -->
+                                        <div class="reply-item mt-3 ps-4 border-start">
+                                            <div class="d-flex gap-3">
+                                                <a href="profile.html">
+                                                    <img src="https://picsum.photos/seed/author1/40/40" class="rounded-circle flex-shrink-0" width="40" height="40" alt="Author">
+                                                </a>
+                                                <div class="flex-grow-1">
+                                                    <div class="comment-content bg-primary-subtle rounded-3 p-3">
+                                                        <div class="d-flex justify-content-between mb-2">
+                                                            <div>
+                                                                <a href="profile.html" class="fw-semibold text-decoration-none">John Anderson</a>
+                                                                <span class="badge bg-dark ms-2">Author</span>
+                                                                <p class="text-muted small mb-0">1 hour ago</p>
+                                                            </div>
+                                                        </div>
+                                                        <p class="mb-0">Thank you, Sarah! It's great to hear from someone in the medical field. The advances in AI diagnostics are truly remarkable.</p>
+                                                    </div>
+                                                    <div class="comment-actions d-flex gap-3 mt-2 ps-3">
+                                                        <button class="btn btn-sm btn-link text-decoration-none p-0">
+                                                            <i class="bi bi-heart me-1"></i>8
+                                                        </button>
+                                                        <button class="btn btn-sm btn-link text-decoration-none p-0">
+                                                            <i class="bi bi-reply me-1"></i>Reply
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Comment 2 -->
+                            <div class="comment-item mb-4">
+                                <div class="d-flex gap-3">
+                                    <a href="profile.html">
+                                        <img src="https://picsum.photos/seed/comm2/50/50" class="rounded-circle flex-shrink-0" width="50" height="50" alt="Commenter">
+                                    </a>
+                                    <div class="flex-grow-1">
+                                        <div class="comment-content bg-light rounded-3 p-3">
+                                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                                <div>
+                                                    <a href="profile.html" class="fw-semibold text-decoration-none">David Chen</a>
+                                                    <p class="text-muted small mb-0">5 hours ago</p>
+                                                </div>
+                                                <div class="dropdown">
+                                                    <button class="btn btn-sm btn-link text-muted" data-bs-toggle="dropdown">
+                                                        <i class="bi bi-three-dots"></i>
+                                                    </button>
+                                                    <ul class="dropdown-menu dropdown-menu-end">
+                                                        <li><a class="dropdown-item" href="#">Report</a></li>
+                                                        <li><a class="dropdown-item" href="#">Copy Link</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <p class="mb-0">I have mixed feelings about autonomous vehicles. While the safety statistics are compelling, I'm not sure I'm ready to give up control of my car. What do others think about this transition?</p>
+                                        </div>
+                                        <div class="comment-actions d-flex gap-3 mt-2 ps-3">
+                                            <button class="btn btn-sm btn-link text-decoration-none p-0">
+                                                <i class="bi bi-heart me-1"></i>15
+                                            </button>
+                                            <button class="btn btn-sm btn-link text-decoration-none p-0">
+                                                <i class="bi bi-reply me-1"></i>Reply
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Comment 3 -->
+                            <div class="comment-item mb-4">
+                                <div class="d-flex gap-3">
+                                    <a href="profile.html">
+                                        <img src="https://picsum.photos/seed/comm3/50/50" class="rounded-circle flex-shrink-0" width="50" height="50" alt="Commenter">
+                                    </a>
+                                    <div class="flex-grow-1">
+                                        <div class="comment-content bg-light rounded-3 p-3">
+                                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                                <div>
+                                                    <a href="profile.html" class="fw-semibold text-decoration-none">Emily Rodriguez</a>
+                                                    <p class="text-muted small mb-0">8 hours ago</p>
+                                                </div>
+                                                <div class="dropdown">
+                                                    <button class="btn btn-sm btn-link text-muted" data-bs-toggle="dropdown">
+                                                        <i class="bi bi-three-dots"></i>
+                                                    </button>
+                                                    <ul class="dropdown-menu dropdown-menu-end">
+                                                        <li><a class="dropdown-item" href="#">Report</a></li>
+                                                        <li><a class="dropdown-item" href="#">Copy Link</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <p class="mb-0">The section on challenges is crucial. We need more discussions about algorithmic bias and privacy. I'd love to see a follow-up article specifically on AI ethics! Great work!</p>
+                                        </div>
+                                        <div class="comment-actions d-flex gap-3 mt-2 ps-3">
+                                            <button class="btn btn-sm btn-link text-decoration-none p-0">
+                                                <i class="bi bi-heart me-1"></i>32
+                                            </button>
+                                            <button class="btn btn-sm btn-link text-decoration-none p-0">
+                                                <i class="bi bi-reply me-1"></i>Reply
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Load More Comments -->
+                            <div class="text-center mt-4">
+                                <button class="btn btn-outline-primary rounded-pill px-4">
+                                    Load More Comments <i class="bi bi-arrow-down ms-1"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4 d-none d-lg-block">
+                    <div class="sidebar sticky-sidebar">
+                        <!-- Author Widget -->
+                        <div class="sidebar-widget mb-4">
+                            <div class="card border-0 shadow-sm">
+                                <div class="card-body text-center p-4">
+                                    <a href="profile.html">
+                                        <img src="https://picsum.photos/seed/author1/80/80" class="rounded-circle mb-3" alt="Author">
+                                    </a>
+                                    <h6 class="fw-semibold mb-1">
+                                        <a href="profile.html" class="text-decoration-none">John Anderson</a>
+                                    </h6>
+                                    <p class="text-muted small mb-3">Tech Writer</p>
+                                    <div class="d-flex justify-content-center gap-4 mb-3 small">
+                                        <div><strong>156</strong><br><span class="text-muted">Posts</span></div>
+                                        <div><strong>45K</strong><br><span class="text-muted">Followers</span></div>
+                                        <div><strong>2.1M</strong><br><span class="text-muted">Views</span></div>
+                                    </div>
+                                    <a href="profile.html" class="btn btn-primary btn-sm rounded-pill w-100">Follow</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Related Posts -->
+                        <div class="sidebar-widget mb-4">
+                            <h6 class="fw-semibold mb-3">Related Posts</h6>
+                            <div class="related-posts">
+                                <a href="post.html" class="related-post-item d-flex gap-3 mb-3 text-decoration-none">
+                                    <img src="https://picsum.photos/seed/rel1/80/80" class="rounded" width="80" height="80" alt="Related">
+                                    <div>
+                                        <h6 class="small fw-semibold text-dark mb-1">Machine Learning for Beginners: A Complete Guide</h6>
+                                        <p class="text-muted small mb-0"><i class="bi bi-eye me-1"></i>5.2K views</p>
+                                    </div>
+                                </a>
+                                <a href="post.html" class="related-post-item d-flex gap-3 mb-3 text-decoration-none">
+                                    <img src="https://picsum.photos/seed/rel2/80/80" class="rounded" width="80" height="80" alt="Related">
+                                    <div>
+                                        <h6 class="small fw-semibold text-dark mb-1">Top 10 AI Tools Every Developer Should Know</h6>
+                                        <p class="text-muted small mb-0"><i class="bi bi-eye me-1"></i>3.8K views</p>
+                                    </div>
+                                </a>
+                                <a href="post.html" class="related-post-item d-flex gap-3 mb-3 text-decoration-none">
+                                    <img src="https://picsum.photos/seed/rel3/80/80" class="rounded" width="80" height="80" alt="Related">
+                                    <div>
+                                        <h6 class="small fw-semibold text-dark mb-1">The Ethics of Artificial Intelligence in 2024</h6>
+                                        <p class="text-muted small mb-0"><i class="bi bi-eye me-1"></i>4.1K views</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Categories Widget -->
+                        <div class="sidebar-widget mb-4">
+                            <h6 class="fw-semibold mb-3">Categories</h6>
+                            <div class="d-flex flex-wrap gap-2">
+                                <a href="category.html" class="badge bg-primary text-decoration-none">Technology</a>
+                                <a href="category.html" class="badge bg-success text-decoration-none">Lifestyle</a>
+                                <a href="category.html" class="badge bg-warning text-dark text-decoration-none">Travel</a>
+                                <a href="category.html" class="badge bg-danger text-decoration-none">Food</a>
+                                <a href="category.html" class="badge bg-info text-decoration-none">Business</a>
+                                <a href="category.html" class="badge bg-secondary text-decoration-none">Health</a>
+                            </div>
+                        </div>
+
+                        <!-- Newsletter Widget -->
+                        <div class="sidebar-widget">
+                            <div class="card border-0 bg-primary text-white">
+                                <div class="card-body p-4">
+                                    <h6 class="fw-semibold mb-2"><i class="bi bi-envelope me-2"></i>Newsletter</h6>
+                                    <p class="small opacity-75 mb-3">Get the latest posts delivered to your inbox.</p>
+                                    <input type="email" class="form-control mb-2" placeholder="Your email">
+                                    <button class="btn btn-light w-100 text-primary fw-semibold">Subscribe</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Related Posts Section -->
+    <section class="related-posts-section py-5 bg-light">
+        <div class="container">
+            <h3 class="fw-bold mb-4">You Might Also Like</h3>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <article class="card border-0 shadow-sm h-100 post-card">
+                        <img src="https://picsum.photos/seed/more1/300/200" class="card-img-top" alt="Post">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Technology</span>
+                            <h6 class="card-title">
+                                <a href="post.html" class="text-decoration-none text-dark">Building Smart Apps with TensorFlow</a>
+                            </h6>
+                            <div class="text-muted small">
+                                <i class="bi bi-eye me-1"></i>2.1K views
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="card border-0 shadow-sm h-100 post-card">
+                        <img src="https://picsum.photos/seed/more2/300/200" class="card-img-top" alt="Post">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Lifestyle</span>
+                            <h6 class="card-title">
+                                <a href="post.html" class="text-decoration-none text-dark">Digital Detox: Finding Balance</a>
+                            </h6>
+                            <div class="text-muted small">
+                                <i class="bi bi-eye me-1"></i>1.8K views
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="card border-0 shadow-sm h-100 post-card">
+                        <img src="https://picsum.photos/seed/more3/300/200" class="card-img-top" alt="Post">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark mb-2">Business</span>
+                            <h6 class="card-title">
+                                <a href="post.html" class="text-decoration-none text-dark">AI Startups to Watch in 2024</a>
+                            </h6>
+                            <div class="text-muted small">
+                                <i class="bi bi-eye me-1"></i>3.4K views
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="card border-0 shadow-sm h-100 post-card">
+                        <img src="https://picsum.photos/seed/more4/300/200" class="card-img-top" alt="Post">
+                        <div class="card-body">
+                            <span class="badge bg-danger mb-2">Health</span>
+                            <h6 class="card-title">
+                                <a href="post.html" class="text-decoration-none text-dark">Wearable Tech and Health Monitoring</a>
+                            </h6>
+                            <div class="text-muted small">
+                                <i class="bi bi-eye me-1"></i>2.7K views
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-journal-richtext me-2"></i>BlogSphere</h5>
+                    <p class="text-muted">A modern blog platform for sharing ideas, stories, and knowledge with the world.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="me-3 text-white"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="#" class="me-3 text-white"><i class="bi bi-twitter-x fs-5"></i></a>
+                        <a href="#" class="me-3 text-white"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="#" class="me-3 text-white"><i class="bi bi-linkedin fs-5"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-youtube fs-5"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-semibold mb-3">Categories</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="category.html">Technology</a></li>
+                        <li><a href="category.html">Lifestyle</a></li>
+                        <li><a href="category.html">Travel</a></li>
+                        <li><a href="category.html">Food</a></li>
+                        <li><a href="category.html">Business</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-semibold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Write for Us</a></li>
+                        <li><a href="#">Advertise</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-semibold mb-3">Support</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-semibold mb-3">Contact</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><i class="bi bi-envelope me-2"></i>hello@blogsphere.com</li>
+                        <li><i class="bi bi-telephone me-2"></i>+1 (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 opacity-25">
+            <div class="text-center">
+                <p class="mb-0 text-muted small">&copy; 2024 BlogSphere. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="btn btn-primary btn-lg back-to-top rounded-circle" id="backToTop">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

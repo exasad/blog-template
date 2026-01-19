@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Anderson - BlogSphere</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-journal-richtext text-primary me-2"></i>BlogSphere
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Categories</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="category.html?cat=technology">Technology</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=lifestyle">Lifestyle</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=travel">Travel</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=food">Food & Recipes</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=business">Business</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <form class="d-flex search-form">
+                        <div class="input-group">
+                            <input class="form-control" type="search" placeholder="Search...">
+                            <button class="btn btn-outline-primary" type="submit">
+                                <i class="bi bi-search"></i>
+                            </button>
+                        </div>
+                    </form>
+                    <a href="profile.html" class="btn btn-primary rounded-pill px-3">
+                        <i class="bi bi-person-circle me-1"></i> Profile
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Profile Header -->
+    <section class="profile-header">
+        <!-- Cover Image -->
+        <div class="profile-cover" style="background-image: url('https://picsum.photos/seed/cover/1920/400');">
+            <div class="cover-overlay"></div>
+        </div>
+
+        <div class="container">
+            <div class="profile-info-card">
+                <div class="row align-items-end">
+                    <div class="col-lg-8">
+                        <div class="d-flex flex-column flex-md-row align-items-center align-items-md-end gap-4">
+                            <div class="profile-avatar-wrapper">
+                                <img src="https://picsum.photos/seed/author1/200/200" class="profile-avatar rounded-circle" alt="John Anderson">
+                                <span class="profile-badge"><i class="bi bi-patch-check-fill"></i></span>
+                            </div>
+                            <div class="text-center text-md-start">
+                                <h1 class="display-6 fw-bold mb-1">John Anderson</h1>
+                                <p class="text-muted mb-2">@johnanderson</p>
+                                <p class="lead mb-3">Tech Writer & AI Researcher | Making complex technology accessible to everyone</p>
+                                <div class="d-flex flex-wrap justify-content-center justify-content-md-start gap-3 text-muted small">
+                                    <span><i class="bi bi-geo-alt me-1"></i>San Francisco, CA</span>
+                                    <span><i class="bi bi-briefcase me-1"></i>MIT PhD</span>
+                                    <span><i class="bi bi-calendar3 me-1"></i>Joined Jan 2020</span>
+                                    <span><i class="bi bi-link-45deg me-1"></i><a href="#" class="text-primary">johnanderson.tech</a></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mt-4 mt-lg-0">
+                        <div class="d-flex flex-wrap justify-content-center justify-content-lg-end gap-2">
+                            <button class="btn btn-primary rounded-pill px-4">
+                                <i class="bi bi-person-plus me-1"></i>Follow
+                            </button>
+                            <button class="btn btn-outline-primary rounded-pill">
+                                <i class="bi bi-envelope"></i>
+                            </button>
+                            <div class="dropdown">
+                                <button class="btn btn-outline-secondary rounded-pill" data-bs-toggle="dropdown">
+                                    <i class="bi bi-three-dots"></i>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="#"><i class="bi bi-share me-2"></i>Share Profile</a></li>
+                                    <li><a class="dropdown-item" href="#"><i class="bi bi-bell me-2"></i>Turn on Notifications</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-flag me-2"></i>Report</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats -->
+                <div class="profile-stats mt-4 pt-4 border-top">
+                    <div class="row text-center">
+                        <div class="col-4 col-md-2">
+                            <div class="stat-item">
+                                <h4 class="fw-bold mb-0">156</h4>
+                                <span class="text-muted small">Posts</span>
+                            </div>
+                        </div>
+                        <div class="col-4 col-md-2">
+                            <div class="stat-item">
+                                <h4 class="fw-bold mb-0">45.2K</h4>
+                                <span class="text-muted small">Followers</span>
+                            </div>
+                        </div>
+                        <div class="col-4 col-md-2">
+                            <div class="stat-item">
+                                <h4 class="fw-bold mb-0">892</h4>
+                                <span class="text-muted small">Following</span>
+                            </div>
+                        </div>
+                        <div class="col-4 col-md-2">
+                            <div class="stat-item">
+                                <h4 class="fw-bold mb-0">2.1M</h4>
+                                <span class="text-muted small">Total Views</span>
+                            </div>
+                        </div>
+                        <div class="col-4 col-md-2">
+                            <div class="stat-item">
+                                <h4 class="fw-bold mb-0">89.5K</h4>
+                                <span class="text-muted small">Total Likes</span>
+                            </div>
+                        </div>
+                        <div class="col-4 col-md-2">
+                            <div class="stat-item">
+                                <h4 class="fw-bold mb-0">12.3K</h4>
+                                <span class="text-muted small">Comments</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Content -->
+    <section class="profile-content py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <!-- Tabs Navigation -->
+                    <ul class="nav nav-tabs profile-tabs mb-4" id="profileTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="posts-tab" data-bs-toggle="tab" data-bs-target="#posts" type="button">
+                                <i class="bi bi-file-text me-1"></i>Posts <span class="badge bg-primary ms-1">156</span>
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="about-tab" data-bs-toggle="tab" data-bs-target="#about" type="button">
+                                <i class="bi bi-person me-1"></i>About
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="saved-tab" data-bs-toggle="tab" data-bs-target="#saved" type="button">
+                                <i class="bi bi-bookmark me-1"></i>Saved <span class="badge bg-secondary ms-1">24</span>
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="liked-tab" data-bs-toggle="tab" data-bs-target="#liked" type="button">
+                                <i class="bi bi-heart me-1"></i>Liked <span class="badge bg-secondary ms-1">312</span>
+                            </button>
+                        </li>
+                    </ul>
+
+                    <!-- Tab Content -->
+                    <div class="tab-content" id="profileTabsContent">
+                        <!-- Posts Tab -->
+                        <div class="tab-pane fade show active" id="posts" role="tabpanel">
+                            <!-- Filter Bar -->
+                            <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+                                <div class="btn-group" role="group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary active">All</button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">Technology</button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">AI</button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">Programming</button>
+                                </div>
+                                <select class="form-select form-select-sm w-auto">
+                                    <option>Most Recent</option>
+                                    <option>Most Popular</option>
+                                    <option>Most Viewed</option>
+                                </select>
+                            </div>
+
+                            <!-- Posts List -->
+                            <div class="posts-list">
+                                <!-- Post Item 1 -->
+                                <article class="post-item card border-0 shadow-sm mb-4">
+                                    <div class="row g-0">
+                                        <div class="col-md-4">
+                                            <img src="https://picsum.photos/seed/prof1/400/300" class="img-fluid rounded-start h-100 object-fit-cover" alt="Post">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                                    <span class="badge bg-primary">Technology</span>
+                                                    <button class="btn btn-sm btn-link text-muted"><i class="bi bi-three-dots"></i></button>
+                                                </div>
+                                                <h5 class="card-title">
+                                                    <a href="post.html" class="text-decoration-none text-dark">The Future of Artificial Intelligence in Everyday Life</a>
+                                                </h5>
+                                                <p class="card-text text-muted small">Discover how AI is transforming the way we live, work, and interact with technology in 2024 and beyond...</p>
+                                                <div class="d-flex justify-content-between align-items-center">
+                                                    <div class="post-meta text-muted small">
+                                                        <span><i class="bi bi-calendar3 me-1"></i>Jan 15, 2024</span>
+                                                        <span class="ms-3"><i class="bi bi-clock me-1"></i>8 min</span>
+                                                    </div>
+                                                    <div class="post-stats text-muted small">
+                                                        <span><i class="bi bi-eye me-1"></i>12.5K</span>
+                                                        <span class="ms-2"><i class="bi bi-heart me-1"></i>843</span>
+                                                        <span class="ms-2"><i class="bi bi-chat me-1"></i>156</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- Post Item 2 -->
+                                <article class="post-item card border-0 shadow-sm mb-4">
+                                    <div class="row g-0">
+                                        <div class="col-md-4">
+                                            <img src="https://picsum.photos/seed/prof2/400/300" class="img-fluid rounded-start h-100 object-fit-cover" alt="Post">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                                    <span class="badge bg-info">Web Development</span>
+                                                    <button class="btn btn-sm btn-link text-muted"><i class="bi bi-three-dots"></i></button>
+                                                </div>
+                                                <h5 class="card-title">
+                                                    <a href="post.html" class="text-decoration-none text-dark">10 Web Development Trends to Watch in 2024</a>
+                                                </h5>
+                                                <p class="card-text text-muted small">Explore the latest trends shaping the future of web development, from AI integration to advanced CSS...</p>
+                                                <div class="d-flex justify-content-between align-items-center">
+                                                    <div class="post-meta text-muted small">
+                                                        <span><i class="bi bi-calendar3 me-1"></i>Jan 12, 2024</span>
+                                                        <span class="ms-3"><i class="bi bi-clock me-1"></i>6 min</span>
+                                                    </div>
+                                                    <div class="post-stats text-muted small">
+                                                        <span><i class="bi bi-eye me-1"></i>8.2K</span>
+                                                        <span class="ms-2"><i class="bi bi-heart me-1"></i>567</span>
+                                                        <span class="ms-2"><i class="bi bi-chat me-1"></i>89</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- Post Item 3 -->
+                                <article class="post-item card border-0 shadow-sm mb-4">
+                                    <div class="row g-0">
+                                        <div class="col-md-4">
+                                            <img src="https://picsum.photos/seed/prof3/400/300" class="img-fluid rounded-start h-100 object-fit-cover" alt="Post">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                                    <span class="badge bg-warning text-dark">Programming</span>
+                                                    <button class="btn btn-sm btn-link text-muted"><i class="bi bi-three-dots"></i></button>
+                                                </div>
+                                                <h5 class="card-title">
+                                                    <a href="post.html" class="text-decoration-none text-dark">Mastering TypeScript: Advanced Patterns and Best Practices</a>
+                                                </h5>
+                                                <p class="card-text text-muted small">Take your TypeScript skills to the next level with these advanced patterns and real-world examples...</p>
+                                                <div class="d-flex justify-content-between align-items-center">
+                                                    <div class="post-meta text-muted small">
+                                                        <span><i class="bi bi-calendar3 me-1"></i>Jan 8, 2024</span>
+                                                        <span class="ms-3"><i class="bi bi-clock me-1"></i>12 min</span>
+                                                    </div>
+                                                    <div class="post-stats text-muted small">
+                                                        <span><i class="bi bi-eye me-1"></i>15.3K</span>
+                                                        <span class="ms-2"><i class="bi bi-heart me-1"></i>1.2K</span>
+                                                        <span class="ms-2"><i class="bi bi-chat me-1"></i>234</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- Post Item 4 -->
+                                <article class="post-item card border-0 shadow-sm mb-4">
+                                    <div class="row g-0">
+                                        <div class="col-md-4">
+                                            <img src="https://picsum.photos/seed/prof4/400/300" class="img-fluid rounded-start h-100 object-fit-cover" alt="Post">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                                    <span class="badge bg-success">DevOps</span>
+                                                    <button class="btn btn-sm btn-link text-muted"><i class="bi bi-three-dots"></i></button>
+                                                </div>
+                                                <h5 class="card-title">
+                                                    <a href="post.html" class="text-decoration-none text-dark">Kubernetes Best Practices for Production Workloads</a>
+                                                </h5>
+                                                <p class="card-text text-muted small">Essential tips and strategies for running reliable Kubernetes clusters in production environments...</p>
+                                                <div class="d-flex justify-content-between align-items-center">
+                                                    <div class="post-meta text-muted small">
+                                                        <span><i class="bi bi-calendar3 me-1"></i>Jan 5, 2024</span>
+                                                        <span class="ms-3"><i class="bi bi-clock me-1"></i>10 min</span>
+                                                    </div>
+                                                    <div class="post-stats text-muted small">
+                                                        <span><i class="bi bi-eye me-1"></i>9.8K</span>
+                                                        <span class="ms-2"><i class="bi bi-heart me-1"></i>712</span>
+                                                        <span class="ms-2"><i class="bi bi-chat me-1"></i>145</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- Post Item 5 -->
+                                <article class="post-item card border-0 shadow-sm mb-4">
+                                    <div class="row g-0">
+                                        <div class="col-md-4">
+                                            <img src="https://picsum.photos/seed/prof5/400/300" class="img-fluid rounded-start h-100 object-fit-cover" alt="Post">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <div class="card-body">
+                                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                                    <span class="badge bg-danger">Machine Learning</span>
+                                                    <button class="btn btn-sm btn-link text-muted"><i class="bi bi-three-dots"></i></button>
+                                                </div>
+                                                <h5 class="card-title">
+                                                    <a href="post.html" class="text-decoration-none text-dark">Building Your First Neural Network from Scratch</a>
+                                                </h5>
+                                                <p class="card-text text-muted small">A beginner-friendly guide to understanding and implementing neural networks using Python...</p>
+                                                <div class="d-flex justify-content-between align-items-center">
+                                                    <div class="post-meta text-muted small">
+                                                        <span><i class="bi bi-calendar3 me-1"></i>Jan 2, 2024</span>
+                                                        <span class="ms-3"><i class="bi bi-clock me-1"></i>15 min</span>
+                                                    </div>
+                                                    <div class="post-stats text-muted small">
+                                                        <span><i class="bi bi-eye me-1"></i>22.1K</span>
+                                                        <span class="ms-2"><i class="bi bi-heart me-1"></i>1.8K</span>
+                                                        <span class="ms-2"><i class="bi bi-chat me-1"></i>298</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- Load More -->
+                                <div class="text-center mt-4">
+                                    <button class="btn btn-outline-primary rounded-pill px-5">
+                                        Load More Posts <i class="bi bi-arrow-down ms-1"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- About Tab -->
+                        <div class="tab-pane fade" id="about" role="tabpanel">
+                            <div class="card border-0 shadow-sm">
+                                <div class="card-body p-4">
+                                    <h5 class="fw-bold mb-4"><i class="bi bi-person-circle me-2"></i>About Me</h5>
+                                    <p>I'm a technology writer and AI researcher with over a decade of experience covering the intersection of technology and everyday life. With a PhD in Computer Science from MIT, I specialize in making complex technical concepts accessible to a broad audience.</p>
+                                    <p>My work has been featured in major publications including TechCrunch, Wired, and The Verge. I'm passionate about exploring how emerging technologies like artificial intelligence, machine learning, and automation are reshaping our world.</p>
+                                    <p>When I'm not writing, you can find me experimenting with new programming languages, contributing to open-source projects, or speaking at tech conferences around the world.</p>
+
+                                    <hr class="my-4">
+
+                                    <h5 class="fw-bold mb-4"><i class="bi bi-briefcase me-2"></i>Experience</h5>
+                                    <div class="experience-item mb-4">
+                                        <div class="d-flex justify-content-between">
+                                            <h6 class="mb-1">Senior Tech Writer</h6>
+                                            <span class="text-muted small">2020 - Present</span>
+                                        </div>
+                                        <p class="text-primary mb-1">BlogSphere</p>
+                                        <p class="text-muted small mb-0">Leading technology coverage and AI research articles.</p>
+                                    </div>
+                                    <div class="experience-item mb-4">
+                                        <div class="d-flex justify-content-between">
+                                            <h6 class="mb-1">AI Research Consultant</h6>
+                                            <span class="text-muted small">2018 - 2020</span>
+                                        </div>
+                                        <p class="text-primary mb-1">Tech Innovations Inc.</p>
+                                        <p class="text-muted small mb-0">Advised startups on AI implementation strategies.</p>
+                                    </div>
+                                    <div class="experience-item mb-4">
+                                        <div class="d-flex justify-content-between">
+                                            <h6 class="mb-1">Research Fellow</h6>
+                                            <span class="text-muted small">2015 - 2018</span>
+                                        </div>
+                                        <p class="text-primary mb-1">MIT AI Lab</p>
+                                        <p class="text-muted small mb-0">Conducted research on natural language processing.</p>
+                                    </div>
+
+                                    <hr class="my-4">
+
+                                    <h5 class="fw-bold mb-4"><i class="bi bi-mortarboard me-2"></i>Education</h5>
+                                    <div class="education-item mb-3">
+                                        <h6 class="mb-1">PhD in Computer Science</h6>
+                                        <p class="text-primary mb-0">Massachusetts Institute of Technology (MIT)</p>
+                                        <p class="text-muted small">2012 - 2015</p>
+                                    </div>
+                                    <div class="education-item">
+                                        <h6 class="mb-1">BSc in Computer Engineering</h6>
+                                        <p class="text-primary mb-0">Stanford University</p>
+                                        <p class="text-muted small">2008 - 2012</p>
+                                    </div>
+
+                                    <hr class="my-4">
+
+                                    <h5 class="fw-bold mb-4"><i class="bi bi-tools me-2"></i>Skills & Expertise</h5>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <span class="badge bg-primary-subtle text-primary">Artificial Intelligence</span>
+                                        <span class="badge bg-primary-subtle text-primary">Machine Learning</span>
+                                        <span class="badge bg-primary-subtle text-primary">Python</span>
+                                        <span class="badge bg-primary-subtle text-primary">TensorFlow</span>
+                                        <span class="badge bg-primary-subtle text-primary">Natural Language Processing</span>
+                                        <span class="badge bg-primary-subtle text-primary">Technical Writing</span>
+                                        <span class="badge bg-primary-subtle text-primary">Data Science</span>
+                                        <span class="badge bg-primary-subtle text-primary">Cloud Computing</span>
+                                        <span class="badge bg-primary-subtle text-primary">JavaScript</span>
+                                        <span class="badge bg-primary-subtle text-primary">React</span>
+                                    </div>
+
+                                    <hr class="my-4">
+
+                                    <h5 class="fw-bold mb-4"><i class="bi bi-link-45deg me-2"></i>Connect</h5>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <a href="#" class="btn btn-outline-dark"><i class="bi bi-twitter-x me-2"></i>Twitter</a>
+                                        <a href="#" class="btn btn-outline-primary"><i class="bi bi-linkedin me-2"></i>LinkedIn</a>
+                                        <a href="#" class="btn btn-outline-dark"><i class="bi bi-github me-2"></i>GitHub</a>
+                                        <a href="#" class="btn btn-outline-secondary"><i class="bi bi-globe me-2"></i>Website</a>
+                                        <a href="#" class="btn btn-outline-danger"><i class="bi bi-youtube me-2"></i>YouTube</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Saved Tab -->
+                        <div class="tab-pane fade" id="saved" role="tabpanel">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <article class="card border-0 shadow-sm h-100 post-card">
+                                        <div class="position-relative">
+                                            <img src="https://picsum.photos/seed/saved1/400/250" class="card-img-top" alt="Saved Post">
+                                            <span class="badge bg-success position-absolute top-0 start-0 m-3">Lifestyle</span>
+                                            <button class="btn btn-light btn-sm position-absolute top-0 end-0 m-3">
+                                                <i class="bi bi-bookmark-fill text-primary"></i>
+                                            </button>
+                                        </div>
+                                        <div class="card-body">
+                                            <h6 class="card-title">
+                                                <a href="post.html" class="text-decoration-none text-dark">Minimalist Living: A Complete Guide</a>
+                                            </h6>
+                                            <p class="text-muted small mb-2">by Sarah Miller</p>
+                                            <div class="text-muted small">
+                                                <span><i class="bi bi-eye me-1"></i>5.2K</span>
+                                                <span class="ms-2"><i class="bi bi-heart me-1"></i>412</span>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                                <div class="col-md-6">
+                                    <article class="card border-0 shadow-sm h-100 post-card">
+                                        <div class="position-relative">
+                                            <img src="https://picsum.photos/seed/saved2/400/250" class="card-img-top" alt="Saved Post">
+                                            <span class="badge bg-warning text-dark position-absolute top-0 start-0 m-3">Travel</span>
+                                            <button class="btn btn-light btn-sm position-absolute top-0 end-0 m-3">
+                                                <i class="bi bi-bookmark-fill text-primary"></i>
+                                            </button>
+                                        </div>
+                                        <div class="card-body">
+                                            <h6 class="card-title">
+                                                <a href="post.html" class="text-decoration-none text-dark">Hidden Gems: 15 Underrated Destinations</a>
+                                            </h6>
+                                            <p class="text-muted small mb-2">by Emily Chen</p>
+                                            <div class="text-muted small">
+                                                <span><i class="bi bi-eye me-1"></i>8.7K</span>
+                                                <span class="ms-2"><i class="bi bi-heart me-1"></i>678</span>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                                <div class="col-md-6">
+                                    <article class="card border-0 shadow-sm h-100 post-card">
+                                        <div class="position-relative">
+                                            <img src="https://picsum.photos/seed/saved3/400/250" class="card-img-top" alt="Saved Post">
+                                            <span class="badge bg-danger position-absolute top-0 start-0 m-3">Food</span>
+                                            <button class="btn btn-light btn-sm position-absolute top-0 end-0 m-3">
+                                                <i class="bi bi-bookmark-fill text-primary"></i>
+                                            </button>
+                                        </div>
+                                        <div class="card-body">
+                                            <h6 class="card-title">
+                                                <a href="post.html" class="text-decoration-none text-dark">Mastering Italian Cuisine</a>
+                                            </h6>
+                                            <p class="text-muted small mb-2">by Chef Marco</p>
+                                            <div class="text-muted small">
+                                                <span><i class="bi bi-eye me-1"></i>12.3K</span>
+                                                <span class="ms-2"><i class="bi bi-heart me-1"></i>1.1K</span>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                                <div class="col-md-6">
+                                    <article class="card border-0 shadow-sm h-100 post-card">
+                                        <div class="position-relative">
+                                            <img src="https://picsum.photos/seed/saved4/400/250" class="card-img-top" alt="Saved Post">
+                                            <span class="badge bg-info position-absolute top-0 start-0 m-3">Business</span>
+                                            <button class="btn btn-light btn-sm position-absolute top-0 end-0 m-3">
+                                                <i class="bi bi-bookmark-fill text-primary"></i>
+                                            </button>
+                                        </div>
+                                        <div class="card-body">
+                                            <h6 class="card-title">
+                                                <a href="post.html" class="text-decoration-none text-dark">Building a Successful Startup</a>
+                                            </h6>
+                                            <p class="text-muted small mb-2">by Alex Turner</p>
+                                            <div class="text-muted small">
+                                                <span><i class="bi bi-eye me-1"></i>9.1K</span>
+                                                <span class="ms-2"><i class="bi bi-heart me-1"></i>756</span>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Liked Tab -->
+                        <div class="tab-pane fade" id="liked" role="tabpanel">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <article class="card border-0 shadow-sm h-100 post-card">
+                                        <div class="position-relative">
+                                            <img src="https://picsum.photos/seed/liked1/400/250" class="card-img-top" alt="Liked Post">
+                                            <span class="badge bg-secondary position-absolute top-0 start-0 m-3">Health</span>
+                                        </div>
+                                        <div class="card-body">
+                                            <h6 class="card-title">
+                                                <a href="post.html" class="text-decoration-none text-dark">The Science of Sleep: Optimizing Rest</a>
+                                            </h6>
+                                            <p class="text-muted small mb-2">by Dr. Lisa Park</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="text-muted small">
+                                                    <span><i class="bi bi-eye me-1"></i>7.8K</span>
+                                                    <span class="ms-2"><i class="bi bi-heart-fill text-danger me-1"></i>623</span>
+                                                </div>
+                                                <small class="text-muted">Liked 2 days ago</small>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                                <div class="col-md-6">
+                                    <article class="card border-0 shadow-sm h-100 post-card">
+                                        <div class="position-relative">
+                                            <img src="https://picsum.photos/seed/liked2/400/250" class="card-img-top" alt="Liked Post">
+                                            <span class="badge bg-primary position-absolute top-0 start-0 m-3">Technology</span>
+                                        </div>
+                                        <div class="card-body">
+                                            <h6 class="card-title">
+                                                <a href="post.html" class="text-decoration-none text-dark">Quantum Computing Explained Simply</a>
+                                            </h6>
+                                            <p class="text-muted small mb-2">by David Kim</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="text-muted small">
+                                                    <span><i class="bi bi-eye me-1"></i>11.2K</span>
+                                                    <span class="ms-2"><i class="bi bi-heart-fill text-danger me-1"></i>891</span>
+                                                </div>
+                                                <small class="text-muted">Liked 3 days ago</small>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                                <div class="col-md-6">
+                                    <article class="card border-0 shadow-sm h-100 post-card">
+                                        <div class="position-relative">
+                                            <img src="https://picsum.photos/seed/liked3/400/250" class="card-img-top" alt="Liked Post">
+                                            <span class="badge bg-success position-absolute top-0 start-0 m-3">Productivity</span>
+                                        </div>
+                                        <div class="card-body">
+                                            <h6 class="card-title">
+                                                <a href="post.html" class="text-decoration-none text-dark">Deep Work: Mastering Focus</a>
+                                            </h6>
+                                            <p class="text-muted small mb-2">by James Clear</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="text-muted small">
+                                                    <span><i class="bi bi-eye me-1"></i>18.5K</span>
+                                                    <span class="ms-2"><i class="bi bi-heart-fill text-danger me-1"></i>1.4K</span>
+                                                </div>
+                                                <small class="text-muted">Liked 5 days ago</small>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                                <div class="col-md-6">
+                                    <article class="card border-0 shadow-sm h-100 post-card">
+                                        <div class="position-relative">
+                                            <img src="https://picsum.photos/seed/liked4/400/250" class="card-img-top" alt="Liked Post">
+                                            <span class="badge bg-warning text-dark position-absolute top-0 start-0 m-3">Design</span>
+                                        </div>
+                                        <div class="card-body">
+                                            <h6 class="card-title">
+                                                <a href="post.html" class="text-decoration-none text-dark">UI/UX Design Principles for 2024</a>
+                                            </h6>
+                                            <p class="text-muted small mb-2">by Anna Rodriguez</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="text-muted small">
+                                                    <span><i class="bi bi-eye me-1"></i>6.3K</span>
+                                                    <span class="ms-2"><i class="bi bi-heart-fill text-danger me-1"></i>478</span>
+                                                </div>
+                                                <small class="text-muted">Liked 1 week ago</small>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <!-- Activity Summary -->
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body">
+                            <h6 class="fw-semibold mb-3"><i class="bi bi-activity me-2"></i>Activity Summary</h6>
+                            <div class="activity-chart mb-3">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="small text-muted">Posts this month</span>
+                                    <span class="fw-semibold">8</span>
+                                </div>
+                                <div class="progress mb-3" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" style="width: 80%"></div>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="small text-muted">Engagement rate</span>
+                                    <span class="fw-semibold">12.5%</span>
+                                </div>
+                                <div class="progress mb-3" style="height: 8px;">
+                                    <div class="progress-bar bg-success" style="width: 65%"></div>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="small text-muted">New followers</span>
+                                    <span class="fw-semibold">+1,234</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-info" style="width: 45%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Top Categories -->
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body">
+                            <h6 class="fw-semibold mb-3"><i class="bi bi-pie-chart me-2"></i>Top Categories</h6>
+                            <div class="category-stats">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <span class="badge bg-primary me-2">AI</span>
+                                        <span class="small">Artificial Intelligence</span>
+                                    </div>
+                                    <span class="fw-semibold">45 posts</span>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <span class="badge bg-info me-2">Web</span>
+                                        <span class="small">Web Development</span>
+                                    </div>
+                                    <span class="fw-semibold">38 posts</span>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <span class="badge bg-warning text-dark me-2">Prog</span>
+                                        <span class="small">Programming</span>
+                                    </div>
+                                    <span class="fw-semibold">32 posts</span>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="d-flex align-items-center">
+                                        <span class="badge bg-success me-2">DevOps</span>
+                                        <span class="small">DevOps & Cloud</span>
+                                    </div>
+                                    <span class="fw-semibold">28 posts</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Featured Post -->
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body">
+                            <h6 class="fw-semibold mb-3"><i class="bi bi-star me-2"></i>Featured Post</h6>
+                            <img src="https://picsum.photos/seed/featured/400/200" class="img-fluid rounded mb-3" alt="Featured">
+                            <h6><a href="post.html" class="text-decoration-none text-dark">The Complete Guide to Machine Learning in 2024</a></h6>
+                            <p class="text-muted small mb-2">A comprehensive walkthrough of ML concepts and applications.</p>
+                            <div class="d-flex justify-content-between text-muted small">
+                                <span><i class="bi bi-eye me-1"></i>45.2K views</span>
+                                <span><i class="bi bi-heart me-1"></i>3.2K likes</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Followers -->
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h6 class="fw-semibold mb-0"><i class="bi bi-people me-2"></i>Recent Followers</h6>
+                                <a href="#" class="small text-primary">View All</a>
+                            </div>
+                            <div class="followers-list">
+                                <div class="d-flex align-items-center justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://picsum.photos/seed/foll1/40/40" class="rounded-circle me-2" alt="Follower">
+                                        <div>
+                                            <p class="fw-semibold mb-0 small">Sarah Mitchell</p>
+                                            <p class="text-muted small mb-0">@sarahm</p>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-sm btn-outline-primary">Follow</button>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://picsum.photos/seed/foll2/40/40" class="rounded-circle me-2" alt="Follower">
+                                        <div>
+                                            <p class="fw-semibold mb-0 small">David Chen</p>
+                                            <p class="text-muted small mb-0">@davidc</p>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-sm btn-outline-primary">Follow</button>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://picsum.photos/seed/foll3/40/40" class="rounded-circle me-2" alt="Follower">
+                                        <div>
+                                            <p class="fw-semibold mb-0 small">Emily Rodriguez</p>
+                                            <p class="text-muted small mb-0">@emilyr</p>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-sm btn-primary">Following</button>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://picsum.photos/seed/foll4/40/40" class="rounded-circle me-2" alt="Follower">
+                                        <div>
+                                            <p class="fw-semibold mb-0 small">Michael Brown</p>
+                                            <p class="text-muted small mb-0">@michaelb</p>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-sm btn-outline-primary">Follow</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-journal-richtext me-2"></i>BlogSphere</h5>
+                    <p class="text-muted">A modern blog platform for sharing ideas, stories, and knowledge with the world.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="me-3 text-white"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="#" class="me-3 text-white"><i class="bi bi-twitter-x fs-5"></i></a>
+                        <a href="#" class="me-3 text-white"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="#" class="me-3 text-white"><i class="bi bi-linkedin fs-5"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-youtube fs-5"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-semibold mb-3">Categories</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="category.html">Technology</a></li>
+                        <li><a href="category.html">Lifestyle</a></li>
+                        <li><a href="category.html">Travel</a></li>
+                        <li><a href="category.html">Food</a></li>
+                        <li><a href="category.html">Business</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-semibold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Write for Us</a></li>
+                        <li><a href="#">Advertise</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-semibold mb-3">Support</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-semibold mb-3">Contact</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><i class="bi bi-envelope me-2"></i>hello@blogsphere.com</li>
+                        <li><i class="bi bi-telephone me-2"></i>+1 (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 opacity-25">
+            <div class="text-center">
+                <p class="mb-0 text-muted small">&copy; 2024 BlogSphere. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="btn btn-primary btn-lg back-to-top rounded-circle" id="backToTop">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
